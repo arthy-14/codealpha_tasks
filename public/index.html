@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreshMart - Fresh Groceries, Delivered to Your Doorstep</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="promo-strip">
+    <strong>Free Same-Day Delivery</strong> on orders above ₹499 · 230+ farm-fresh &amp; supermarket essentials
+  </div>
+
+  <header class="site-header">
+    <div class="container navbar-inner">
+      <a href="/index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+          </svg>
+        </span>
+        <span>Fresh<span class="brand-sub">Mart</span></span>
+      </a>
+
+      <form class="search-form" id="searchForm" role="search">
+        <span class="search-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+        </span>
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search fruits, vegetables, dals, paneer, tea, soap..."
+          aria-label="Search groceries"
+        />
+        <button type="submit">Search</button>
+      </form>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="/index.html" class="nav-link active">Home</a>
+        <a href="/wishlist.html" class="nav-link" id="wishlistNavLink">
+          Wishlist <span class="cart-badge" id="wishlistBadge">0</span>
+        </a>
+        <a href="/orders.html" class="nav-link" id="ordersNavLink" style="display: none;">My Orders</a>
+        <a href="/profile.html" class="nav-link" id="profileNavLink" style="display: none;">Profile</a>
+        <a href="/admin.html" class="nav-link" id="adminNavLink" style="display: none;">Admin</a>
+        <a href="/cart.html" class="nav-link cart-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/>
+            <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>
+          </svg>
+          <span>Cart</span>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </a>
+        <a href="/auth.html" class="nav-link" id="authNavLink">Login / Register</a>
+        <button type="button" class="nav-link user-pill" id="userNavPill" style="display: none;"></button>
+      </nav>
+    </div>
+
+    <div class="category-nav-strip">
+      <div class="container category-nav-list" id="headerCategoryNav" aria-label="Category quick links">
+        <a href="#catalog" class="category-nav-item active" data-category="All">All Products</a>
+        <a href="#catalog" class="category-nav-item" data-category="Fruits">Fruits</a>
+        <a href="#catalog" class="category-nav-item" data-category="Vegetables">Vegetables</a>
+        <a href="#catalog" class="category-nav-item" data-category="Dairy and Bakery">Dairy &amp; Bakery</a>
+        <a href="#catalog" class="category-nav-item" data-category="Rice, Dals and Staples">Rice, Dals &amp; Staples</a>
+        <a href="#catalog" class="category-nav-item" data-category="Snacks">Snacks</a>
+        <a href="#catalog" class="category-nav-item" data-category="Beverages">Beverages</a>
+        <a href="#catalog" class="category-nav-item" data-category="Household Essentials">Household Essentials</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Banner with Real Grocery Photography -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-banner">
+          <img src="/images/banners/hero-grocery.jpg" alt="Fresh farm vegetables and produce market" class="hero-bg-img" />
+          <div class="hero-overlay"></div>
+
+          <div class="hero-inner">
+            <div class="hero-content">
+              <div class="hero-eyebrow">230+ Fresh Groceries · Farm-to-Kitchen Quality</div>
+              <h1>Fresh Groceries, Delivered to Your Doorstep</h1>
+              <p>
+                Shop crisp orchard fruits, daily-harvested vegetables, pure dairy &amp; artisan bakery, aromatic rice &amp; dals, snacks, beverages, and household essentials—delivered fast at honest supermarket prices.
+              </p>
+              <div class="hero-actions">
+                <a href="#catalog" class="btn hero-btn-primary btn-lg">Shop Now</a>
+                <a href="#special-offers" class="btn hero-btn-secondary btn-lg">View Special Offers</a>
+              </div>
+            </div>
+
+            <div class="hero-stat-panel">
+              <div class="hero-stat-item">
+                <span class="hero-stat-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 18H3c-.6 0-1-.4-1-1V7c0-.6.4-1 1-1h10c.6 0 1 .4 1 1v11"/><path d="M14 9h4l4 4v4c0 .6-.4 1-1 1h-2"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+                </span>
+                <div>
+                  <h3>Express Same-Day Delivery</h3>
+                  <p>Free delivery on all orders over ₹499</p>
+                </div>
+              </div>
+              <div class="hero-stat-item">
+                <span class="hero-stat-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+                </span>
+                <div>
+                  <h3>100% Freshness Guarantee</h3>
+                  <p>Handpicked daily from verified farms</p>
+                </div>
+              </div>
+              <div class="hero-stat-item">
+                <span class="hero-stat-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>
+                </span>
+                <div>
+                  <h3>Cash on Delivery Available</h3>
+                  <p>Use code FRESH10 or SAVE50 at checkout</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Categories Section (All 7 Supermarket Categories) -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Shop by Supermarket Aisle</h2>
+            <p class="section-subtitle">7 dedicated aisles stocked fresh with 230+ everyday essentials</p>
+          </div>
+        </div>
+
+        <div class="category-cards-grid" id="categoryCardsGrid">
+          <button type="button" class="category-card" data-category="Fruits">
+            <div class="category-card-img">
+              <img src="/images/products/apples.jpg" alt="Fresh Fruits" loading="lazy" />
+            </div>
+            <div class="category-card-body">
+              <div class="category-card-title">Fruits</div>
+              <div class="category-card-sub">30+ Fresh Picks</div>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category="Vegetables">
+            <div class="category-card-img">
+              <img src="/images/products/tomatoes.jpg" alt="Fresh Vegetables" loading="lazy" />
+            </div>
+            <div class="category-card-body">
+              <div class="category-card-title">Vegetables</div>
+              <div class="category-card-sub">40+ Farm Picks</div>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category="Dairy and Bakery">
+            <div class="category-card-img">
+              <img src="/images/products/milk.jpg" alt="Dairy and Bakery" loading="lazy" />
+            </div>
+            <div class="category-card-body">
+              <div class="category-card-title">Dairy &amp; Bakery</div>
+              <div class="category-card-sub">25+ Chilled &amp; Baked</div>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category="Rice, Dals and Staples">
+            <div class="category-card-img">
+              <img src="/images/products/basmati-rice.jpg" alt="Rice, Dals and Staples" loading="lazy" />
+            </div>
+            <div class="category-card-body">
+              <div class="category-card-title">Rice, Dals &amp; Staples</div>
+              <div class="category-card-sub">35+ Pantry Musts</div>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category="Snacks">
+            <div class="category-card-img">
+              <img src="/images/products/kettle-chips.jpg" alt="Snacks" loading="lazy" />
+            </div>
+            <div class="category-card-body">
+              <div class="category-card-title">Snacks</div>
+              <div class="category-card-sub">40+ Crunch &amp; Nuts</div>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category="Beverages">
+            <div class="category-card-img">
+              <img src="/images/products/orange-juice.jpg" alt="Beverages" loading="lazy" />
+            </div>
+            <div class="category-card-body">
+              <div class="category-card-title">Beverages</div>
+              <div class="category-card-sub">20+ Juices &amp; Teas</div>
+            </div>
+          </button>
+
+          <button type="button" class="category-card" data-category="Household Essentials">
+            <div class="category-card-img">
+              <img src="/images/products/dish-soap.jpg" alt="Household Essentials" loading="lazy" />
+            </div>
+            <div class="category-card-body">
+              <div class="category-card-title">Household</div>
+              <div class="category-card-sub">30+ Home Care</div>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promotional Banners -->
+    <section class="section" style="padding-top: 0.5rem;">
+      <div class="container">
+        <div class="promo-grid">
+          <div class="promo-card">
+            <img src="/images/banners/promo-produce.jpg" alt="Fresh organic produce farmers market" loading="lazy" />
+            <div class="promo-card-overlay"></div>
+            <div class="promo-card-content">
+              <span class="promo-tag">Weekly Harvest</span>
+              <h3>Save Up to 20% on Farm Produce</h3>
+              <p>Crisp seasonal vegetables and orchard fruits picked at peak flavor.</p>
+              <a href="#catalog" class="btn hero-btn-primary btn-sm promo-filter-link" data-category="Vegetables">Shop Vegetables</a>
+            </div>
+          </div>
+
+          <div class="promo-card">
+            <img src="/images/banners/promo-pantry.jpg" alt="Premium rice and pantry grains" loading="lazy" />
+            <div class="promo-card-overlay"></div>
+            <div class="promo-card-content">
+              <span class="promo-tag">Pantry Value</span>
+              <h3>Aged Basmati, Dals &amp; Daily Staples</h3>
+              <p>Use code <strong>SAVE50</strong> on pantry staples orders above ₹599.</p>
+              <a href="#catalog" class="btn hero-btn-primary btn-sm promo-filter-link" data-category="Rice, Dals and Staples">Explore Staples</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section class="section" id="special-offers">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Special Offers</h2>
+            <p class="section-subtitle">Limited-time savings on everyday FreshMart favorites</p>
+          </div>
+        </div>
+        <div class="product-grid" id="specialOffersGrid"></div>
+      </div>
+    </section>
+
+    <!-- Best-Selling Products Section -->
+    <section class="section" id="best-sellers" style="padding-top: 0.5rem;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Best-Selling Products</h2>
+            <p class="section-subtitle">Top-rated essentials loved by FreshMart shoppers</p>
+          </div>
+        </div>
+        <div class="product-grid" id="bestSellersGrid"></div>
+      </div>
+    </section>
+
+    <!-- Full Filterable & Paginated Supermarket Catalog -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">All FreshMart Groceries</h2>
+            <p class="section-subtitle">Dynamically searches across all active SQLite products, descriptions, brands &amp; spelling variations</p>
+          </div>
+        </div>
+
+        <div class="category-bar" id="categoryBar" role="tablist" aria-label="Product categories">
+          <button type="button" class="category-pill active" data-category="All">All Products</button>
+          <button type="button" class="category-pill" data-category="Fruits">Fruits</button>
+          <button type="button" class="category-pill" data-category="Vegetables">Vegetables</button>
+          <button type="button" class="category-pill" data-category="Dairy and Bakery">Dairy &amp; Bakery</button>
+          <button type="button" class="category-pill" data-category="Rice, Dals and Staples">Rice, Dals &amp; Staples</button>
+          <button type="button" class="category-pill" data-category="Snacks">Snacks</button>
+          <button type="button" class="category-pill" data-category="Beverages">Beverages</button>
+          <button type="button" class="category-pill" data-category="Household Essentials">Household Essentials</button>
+        </div>
+
+        <div class="smart-filter-bar">
+          <div class="filter-controls">
+            <select id="priceFilterSelect" class="filter-select" aria-label="Filter by price">
+              <option value="">Price: Any</option>
+              <option value="0-50">Under ₹50</option>
+              <option value="50-150">₹50 – ₹150</option>
+              <option value="150-300">₹150 – ₹300</option>
+              <option value="300-5000">₹300 &amp; Above</option>
+            </select>
+            <select id="ratingFilterSelect" class="filter-select" aria-label="Filter by minimum rating">
+              <option value="">Rating: Any</option>
+              <option value="4.7">4.7★ &amp; Up</option>
+              <option value="4.8">4.8★ &amp; Up</option>
+              <option value="4.9">4.9★ &amp; Up</option>
+            </select>
+            <label class="filter-checkbox">
+              <input type="checkbox" id="inStockOnlyCheckbox" />
+              <span>In Stock Only</span>
+            </label>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="clearFiltersBtn">Clear Filters</button>
+        </div>
+
+        <div class="products-toolbar">
+          <div class="results-count" id="resultsCount">Loading fresh groceries...</div>
+          <select id="sortSelect" class="sort-select" aria-label="Sort products">
+            <option value="featured">Sort: Relevance / Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating-desc">Rating: Highest First</option>
+            <option value="name-asc">Name: A to Z</option>
+          </select>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+
+        <div class="load-more-wrap" id="loadMoreWrap" style="display: none;">
+          <div class="load-more-meta" id="loadMoreMeta"></div>
+          <button type="button" class="btn btn-outline btn-lg" id="loadMoreBtn">Load More Products</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="siteFooter"></footer>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>

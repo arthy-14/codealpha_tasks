@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details - FreshMart</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="promo-strip">
+    <strong>Free Same-Day Delivery</strong> on orders above ₹499 · 230+ farm-fresh &amp; supermarket essentials
+  </div>
+
+  <header class="site-header">
+    <div class="container navbar-inner">
+      <a href="/index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+          </svg>
+        </span>
+        <span>Fresh<span class="brand-sub">Mart</span></span>
+      </a>
+
+      <form class="search-form" id="searchForm" role="search">
+        <span class="search-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+        </span>
+        <input type="search" id="searchInput" placeholder="Search groceries..." aria-label="Search groceries" />
+        <button type="submit">Search</button>
+      </form>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="/index.html" class="nav-link">Home</a>
+        <a href="/wishlist.html" class="nav-link" id="wishlistNavLink">
+          Wishlist <span class="cart-badge" id="wishlistBadge">0</span>
+        </a>
+        <a href="/orders.html" class="nav-link" id="ordersNavLink" style="display: none;">My Orders</a>
+        <a href="/profile.html" class="nav-link" id="profileNavLink" style="display: none;">Profile</a>
+        <a href="/admin.html" class="nav-link" id="adminNavLink" style="display: none;">Admin</a>
+        <a href="/cart.html" class="nav-link cart-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/>
+            <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>
+          </svg>
+          <span>Cart</span>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </a>
+        <a href="/auth.html" class="nav-link" id="authNavLink">Login / Register</a>
+        <button type="button" class="nav-link user-pill" id="userNavPill" style="display: none;"></button>
+      </nav>
+    </div>
+
+    <div class="category-nav-strip">
+      <div class="container category-nav-list">
+        <a href="/index.html#catalog" class="category-nav-item">All Products</a>
+        <a href="/index.html?category=Fruits#catalog" class="category-nav-item">Fruits</a>
+        <a href="/index.html?category=Vegetables#catalog" class="category-nav-item">Vegetables</a>
+        <a href="/index.html?category=Dairy%20and%20Bakery#catalog" class="category-nav-item">Dairy &amp; Bakery</a>
+        <a href="/index.html?category=Rice%2C%20Dals%20and%20Staples#catalog" class="category-nav-item">Rice, Dals &amp; Staples</a>
+        <a href="/index.html?category=Snacks#catalog" class="category-nav-item">Snacks</a>
+        <a href="/index.html?category=Beverages#catalog" class="category-nav-item">Beverages</a>
+        <a href="/index.html?category=Household%20Essentials#catalog" class="category-nav-item">Household Essentials</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/index.html">Home</a>
+        <span>/</span>
+        <a href="/index.html" id="breadcrumbCategory">Category</a>
+        <span>/</span>
+        <span id="breadcrumbName">Product</span>
+      </nav>
+
+      <div id="productDetailContainer">
+        <div class="empty-state">
+          <p>Loading product details...</p>
+        </div>
+      </div>
+
+      <section class="section" id="reviewsSection" style="display: none;">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Customer Reviews &amp; Ratings</h2>
+            <p class="section-subtitle">Verified FreshMart shopper feedback</p>
+          </div>
+        </div>
+        <div class="reviews-layout" id="reviewsContainer"></div>
+      </section>
+
+      <section class="section" id="relatedSection" style="display: none;">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">More in This Category</h2>
+            <p class="section-subtitle">Customers also picked these fresh items</p>
+          </div>
+        </div>
+        <div class="product-grid" id="relatedGrid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer" id="siteFooter"></footer>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/product.js"></script>
+</body>
+</html>

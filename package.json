@@ -1,0 +1,20 @@
+{
+  "name": "freshmart",
+  "version": "1.0.0",
+  "description": "FreshMart - Modern, colourful grocery shopping web app built with HTML, CSS, JavaScript, Node.js, Express, and SQLite.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "build": "node tests/verify_build.js",
+    "test": "node tests/run_tests.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "sqlite3": "^5.1.7"
+  }
+}

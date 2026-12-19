@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: freshmart
+    runtime: node
+    plan: starter
+    buildCommand: npm ci --omit=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    disk:
+      name: freshmart-sqlite-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "10000"
+      - key: DB_PATH
+        value: /data/freshmart.db
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        value: admin@freshmart.com
+      - key: ADMIN_PASSWORD
+        sync: false
